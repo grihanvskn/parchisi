@@ -4,6 +4,9 @@ public class Board : MonoBehaviour
 {
 
     public GameObject[] Cells;
+    public GameObject[] Nests;
+    public GameObject[] Pieces;
+    public GameObject[] Homes;
     public int a;
     public int b;
 

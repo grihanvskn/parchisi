@@ -3,6 +3,7 @@ using UnityEngine;
 public class Nest : MonoBehaviour
 {
     public GameObject FirstCell;
+    public int Player;
 
     void Start()
     {
